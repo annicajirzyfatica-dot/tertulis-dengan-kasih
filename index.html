@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untukmu 🌷</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(180deg,#ffeef3,#fffaf7);
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+color:#444;
+}
+
+section{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:30px;
+text-align:center;
+}
+
+h1{
+font-family:"Cormorant Garamond",serif;
+font-size:52px;
+margin-bottom:20px;
+}
+
+p{
+max-width:650px;
+line-height:1.9;
+font-size:18px;
+}
+
+button{
+margin-top:35px;
+padding:14px 35px;
+border:none;
+border-radius:50px;
+background:#ff8fb1;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+background:#ff6d98;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+max-width:700px;
+}
+
+.flower{
+position:fixed;
+top:-30px;
+font-size:24px;
+animation:fall linear infinite;
+opacity:.8;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+footer{
+padding:40px;
+text-align:center;
+color:#888;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section>
+
+<h1>🌷 Untukmu</h1>
+
+<div class="card">
+
+<p>
+
+Ada sebuah guratan kecil,
+
+untuk seseorang
+
+yang hari ini
+
+layak dirayakan
+
+lebih dari biasanya.
+
+<br><br>
+
+Jika kamu sudah siap,
+
+bukalah perlahan.
+
+Semoga setiap kata
+
+menemanimu.
+
+</p>
+
+<button onclick="window.location='#surat'">
+Buka Surat 🤍
+</button>
+
+</div>
+
+</section>
+
+<section id="surat">
+
+<div class="card">
+
+<h1>💌</h1>
+
+<p>
+
+Angin bersuara,
+
+<br><br>
+
+bahagialah teruntuk kamu mulai hari ini.
+
+<br>
+
+Rayalah dengan gembira,
+tanpa tersakiti.
+
+<br><br>
+
+Untuk sesekali,
+tak apa jika ditangisi
+perihal semua hal
+yang telah berjalan
+tanpa alas kali.
+
+<br><br>
+
+Melihat diri sendiri
+berlumuran darah membanjiri.
+
+<br><br>
+
+Tapi,
+setidaknya untuk hari ini,
+
+<br><br>
+
+tolong berbahagialah,
+wahai raga ini.
+
+<br><br>
+
+Pulanglah
+dengan banyak tawa yang mengiringi,
+agar dapat menulis
+banyak kisah abadi.
+
+<br><br>
+
+Wahai seluruh permaisuri,
+seluruh raja yang abdi,
+
+<br><br>
+
+terima kasih,
+sudah membimbing
+hingga saat ini.
+
+<br><br>
+
+<b>Dua Puluh Lima Juli.</b>
+
+<br><br>
+
+Aku berseri,
+tentang semua hidup ini.
+
+<br><br>
+
+🤍
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h1>🎵</h1>
+
+<p>
+
+Playlist untukmu
+
+</p>
+
+<br>
+
+<a href="https://open.spotify.com/" target="_blank">
+<button>Buka Playlist</button>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+Terangkai dengan kasih.
+
+</footer>
+
+<script>
+
+for(let i=0;i<25;i++){
+
+let flower=document.createElement("div");
+
+flower.className="flower";
+
+flower.innerHTML="🌸";
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.animationDuration=(6+Math.random()*8)+"s";
+
+flower.style.fontSize=(15+Math.random()*20)+"px";
+
+flower.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(flower);
+
+}
+
+</script>
+
+</body>
+       </html>
